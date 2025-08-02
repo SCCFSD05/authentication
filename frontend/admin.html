@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - EcoRide</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-bicycle"></i>
+                    <span>EcoRide Admin</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#dashboard" class="nav-link active" data-section="dashboard"><i
+                                class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="#riders" class="nav-link" data-section="riders"><i class="fas fa-motorcycle"></i>
+                            Riders</a></li>
+                    <li><a href="#users" class="nav-link" data-section="users"><i class="fas fa-users"></i> Users</a>
+                    </li>
+                    <li><a href="#renters" class="nav-link" data-section="renters"><i class="fas fa-car"></i>
+                            Renters</a></li>
+                    <li><a href="#pending-approvals" class="nav-link" data-section="pending-approvals"><i
+                                class="fas fa-clock"></i> Pending Approvals</a></li>
+                    <li><a href="#analytics" class="nav-link" data-section="analytics"><i class="fas fa-chart-bar"></i>
+                            Analytics</a></li>
+                    <li><a href="#settings" class="nav-link" data-section="settings"><i class="fas fa-cog"></i>
+                            Settings</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="btn btn-secondary">Back to Website</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <button class="sidebar-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1 id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-right">
+                    <div class="notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="/placeholder.svg?height=40&width=40" alt="Admin">
+                        <span>Admin User</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="content-area">
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="content-section active">
+                    <div class="stats-cards">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>12,543</h3>
+                                <p>Total Users</p>
+                                <span class="stat-change positive">+12%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-motorcycle"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>1,234</h3>
+                                <p>Active Riders</p>
+                                <span class="stat-change positive">+8%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>567</h3>
+                                <p>Vehicle Renters</p>
+                                <span class="stat-change positive">+15%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h3>23</h3>
+                                <p>Pending Approvals</p>
+                                <span class="stat-change negative">-5%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-charts">
+                        <div class="chart-container">
+                            <h3>Monthly Revenue</h3>
+                            <div class="chart-placeholder">
+                                <i class="fas fa-chart-line"></i>
+                                <p>Revenue Chart Placeholder</p>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <h3>User Growth</h3>
+                            <div class="chart-placeholder">
+                                <i class="fas fa-chart-bar"></i>
+                                <p>Growth Chart Placeholder</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Riders Section -->
+                <section id="riders" class="content-section">
+                    <div class="section-header">
+                        <h2>Riders Management</h2>
+                        <button class="btn btn-primary">Add New Rider</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Vehicle Type</th>
+                                    <th>Status</th>
+                                    <th>Rating</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#R001</td>
+                                    <td>John Doe</td>
+                                    <td>john@example.com</td>
+                                    <td>+91 9876543210</td>
+                                    <td>Cycle</td>
+                                    <td><span class="status active">Active</span></td>
+                                    <td>4.8 ⭐</td>
+                                    <td>
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon" title="Suspend"><i class="fas fa-ban"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#R002</td>
+                                    <td>Jane Smith</td>
+                                    <td>jane@example.com</td>
+                                    <td>+91 9876543211</td>
+                                    <td>Electric Vehicle</td>
+                                    <td><span class="status active">Active</span></td>
+                                    <td>4.9 ⭐</td>
+                                    <td>
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon" title="Suspend"><i class="fas fa-ban"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Users Section -->
+                <section id="users" class="content-section">
+                    <div class="section-header">
+                        <h2>Users Management</h2>
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search users...">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    <th>Total Rides</th>
+                                    <th>Status</th>
+                                    <th>Join Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#U001</td>
+                                    <td>Alice Johnson</td>
+                                    <td>alice@example.com</td>
+                                    <td>+91 9876543212</td>
+                                    <td>45</td>
+                                    <td><span class="status active">Active</span></td>
+                                    <td>2024-01-15</td>
+                                    <td>
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon" title="Block"><i class="fas fa-ban"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#U002</td>
+                                    <td>Bob Wilson</td>
+                                    <td>bob@example.com</td>
+                                    <td>+91 9876543213</td>
+                                    <td>23</td>
+                                    <td><span class="status active">Active</span></td>
+                                    <td>2024-02-20</td>
+                                    <td>
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon" title="Block"><i class="fas fa-ban"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Renters Section -->
+                <section id="renters" class="content-section">
+                    <div class="section-header">
+                        <h2>Vehicle Renters</h2>
+                        <button class="btn btn-primary">Add New Renter</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Vehicles</th>
+                                    <th>Total Earnings</th>
+                                    <th>Status</th>
+                                    <th>Rating</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#V001</td>
+                                    <td>Mike Brown</td>
+                                    <td>mike@example.com</td>
+                                    <td>5 Cycles, 2 EVs</td>
+                                    <td>₹45,000</td>
+                                    <td><span class="status active">Active</span></td>
+                                    <td>4.7 ⭐</td>
+                                    <td>
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon" title="Suspend"><i class="fas fa-ban"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Pending Approvals Section -->
+                <section id="pending-approvals" class="content-section">
+                    <div class="section-header">
+                        <h2>Pending Rider Approvals</h2>
+                        <span class="badge">23 Pending</span>
+                    </div>
+                    <div class="approval-cards">
+                        <div class="approval-card">
+                            <div class="approval-header">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Rider">
+                                <div class="rider-info">
+                                    <h3>David Kumar</h3>
+                                    <p>Applied for Cycle Rider</p>
+                                    <span class="application-date">Applied: 2024-01-20</span>
+                                </div>
+                            </div>
+                            <div class="approval-details">
+                                <div class="detail-item">
+                                    <strong>Phone:</strong> +91 9876543214
+                                </div>
+                                <div class="detail-item">
+                                    <strong>License:</strong> DL123456789
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Experience:</strong> 2 years
+                                </div>
+                            </div>
+                            <div class="approval-actions">
+                                <button class="btn btn-success" onclick="approveRider('David Kumar')">Approve</button>
+                                <button class="btn btn-danger" onclick="rejectRider('David Kumar')">Reject</button>
+                                <button class="btn btn-secondary">View Documents</button>
+                            </div>
+                        </div>
+
+                        <div class="approval-card">
+                            <div class="approval-header">
+                                <img src="/placeholder.svg?height=60&width=60" alt="Rider">
+                                <div class="rider-info">
+                                    <h3>Sarah Patel</h3>
+                                    <p>Applied for EV Rider</p>
+                                    <span class="application-date">Applied: 2024-01-19</span>
+                                </div>
+                            </div>
+                            <div class="approval-details">
+                                <div class="detail-item">
+                                    <strong>Phone:</strong> +91 9876543215
+                                </div>
+                                <div class="detail-item">
+                                    <strong>License:</strong> DL987654321
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Experience:</strong> 3 years
+                                </div>
+                            </div>
+                            <div class="approval-actions">
+                                <button class="btn btn-success" onclick="approveRider('Sarah Patel')">Approve</button>
+                                <button class="btn btn-danger" onclick="rejectRider('Sarah Patel')">Reject</button>
+                                <button class="btn btn-secondary">View Documents</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Analytics Section -->
+                <section id="analytics" class="content-section">
+                    <div class="section-header">
+                        <h2>Analytics & Reports</h2>
+                        <select class="filter-select">
+                            <option>Last 30 Days</option>
+                            <option>Last 3 Months</option>
+                            <option>Last Year</option>
+                        </select>
+                    </div>
+                    <div class="analytics-grid">
+                        <div class="analytics-card">
+                            <h3>Revenue Analytics</h3>
+                            <div class="chart-placeholder">
+                                <i class="fas fa-chart-pie"></i>
+                                <p>Revenue breakdown by service type</p>
+                            </div>
+                        </div>
+                        <div class="analytics-card">
+                            <h3>Popular Routes</h3>
+                            <div class="route-list">
+                                <div class="route-item">
+                                    <span>Airport → City Center</span>
+                                    <span class="route-count">1,234 rides</span>
+                                </div>
+                                <div class="route-item">
+                                    <span>Mall → University</span>
+                                    <span class="route-count">987 rides</span>
+                                </div>
+                                <div class="route-item">
+                                    <span>Station → Business District</span>
+                                    <span class="route-count">756 rides</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Settings Section -->
+                <section id="settings" class="content-section">
+                    <div class="section-header">
+                        <h2>System Settings</h2>
+                    </div>
+                    <div class="settings-grid">
+                        <div class="settings-card">
+                            <h3>Pricing Configuration</h3>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label>Cycle Rate (per km)</label>
+                                    <input type="number" value="5" min="1">
+                                </div>
+                                <div class="form-group">
+                                    <label>EV Rate (per km)</label>
+                                    <input type="number" value="12" min="1">
+                                </div>
+                                <button type="submit" class="btn btn-primary">Update Rates</button>
+                            </form>
+                        </div>
+                        <div class="settings-card">
+                            <h3>System Configuration</h3>
+                            <form class="settings-form">
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" checked>
+                                        Auto-approve verified riders
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox" checked>
+                                        Send email notifications
+                                    </label>
+                                </div>
+                                <div class="form-group">
+                                    <label>
+                                        <input type="checkbox">
+                                        Maintenance mode
+                                    </label>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Save Settings</button>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
